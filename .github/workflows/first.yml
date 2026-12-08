@@ -29,3 +29,10 @@ jobs:
 
       - name: Make React build
         run: npm run build
+
+      - name: create artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: rect-build
+          path: dist/
+          retention-days: 7
