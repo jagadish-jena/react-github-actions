@@ -21,5 +21,8 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: run ESlint
+        run: npm run lint
+
       - name: Make React build
         run: npm run build
